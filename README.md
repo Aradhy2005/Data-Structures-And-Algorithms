@@ -349,6 +349,7 @@ Math
 | [0204-count-primes](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0268-missing-number) |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0367-valid-perfect-square) |
 | [0382-linked-list-random-node](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0382-linked-list-random-node) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1437,4 +1438,24 @@ Math
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
