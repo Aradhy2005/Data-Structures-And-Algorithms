@@ -359,6 +359,7 @@ Math
 | [0231-power-of-two](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0268-missing-number) |
 | [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0367-valid-perfect-square) |
 | [0382-linked-list-random-node](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0382-linked-list-random-node) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1473,6 +1474,7 @@ Math
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/Aradhy2005/Data-Structures-And-Algorithms/tree/master/0319-bulb-switcher) |
 ## Minimax
 |  |
 | ------- |
